@@ -1,16 +1,15 @@
-package com.pluralsight;
+package com.pluralsight.traditional;
 
-import com.pluralsight.streams.Person;
+import com.pluralsight.data.Person;
 
-import java.lang.reflect.Array;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-public class Main {
+public class TraditionalMain {
     private static final Scanner scanner = new Scanner(System.in);
-    private static final ArrayList<Person> people = new ArrayList<>();
-    private static final List<Person> matchedPeople = new ArrayList<>();
+    private static ArrayList<Person> people = new ArrayList<>();
+    private static List<Person> matchedPeople = new ArrayList<>();
     private static boolean running = true;
 
     public static void main(String[] args) {
